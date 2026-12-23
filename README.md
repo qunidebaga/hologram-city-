@@ -252,6 +252,19 @@
 （IEC 62629 系列全息显示标准等）搭建的执行标准体系。概念规格为设计目标，非已实现参数。
 
 
+
+## 代码与提示词 · Code & Prompts
+
+- [`python/prompt_builder.py`](python/prompt_builder.py)：Python 提示词拼装器——按「场景 × 生物 × 时段」生成符合本系列风格纪律的全息投影提示词（中英双语，含负面词）
+- [`prompts/hologram-prompts.json`](prompts/hologram-prompts.json)：结构化 AI 提示词包（风格核心 + 城市作品 + 产品，含参数）
+- [`prompts/style-guide.yaml`](prompts/style-guide.yaml)：风格锚点配置（光色 / 材质 / 亮度纪律 / 禁用词）
+- [`prompts/README.md`](prompts/README.md)：提示词包说明，可直接用于 Midjourney / 即梦 / 可灵 / Stable Diffusion
+
+```bash
+python python/prompt_builder.py --scene 老街 --creature 鲸鱼 --time 入夜
+python python/prompt_builder.py --scene 海湾 --creature 锦鲤 --time 深夜 --lang en
+```
+
 ## 关键词
 
 全息投影 · 城市全息 · 裸眼全息 · 全息显示 · 体积光场 · 全息锦鲤 · 全息鲸鱼 · 全息地标 ·

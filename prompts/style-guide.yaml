@@ -1,0 +1,16 @@
+# 次世代 · 全息城市 — 风格锚点
+palette:
+  primary_light: {name: 冰青, wavelength_nm: 485}
+  secondary_light: {name: 琥珀, wavelength_nm: 590}
+  forbidden: [品红霓虹, 高饱和紫, 赛博朋克粉]
+material:
+  - 体积光点阵 volumetric light points
+  - 线框 wireframe
+  - 光丝衰减 light filament decay
+  - 半透明 translucent, always see the city behind
+brightness_rule: 投影亮度低于环境光一档，白天靠通透，夜晚靠克制
+realism:
+  - 投影必须被雾气晕开、被电线切碎、被海面反射
+  - 环境光逻辑优先于投影特效
+  - 生物母题：锦鲤 / 鲸鱼 / 巨兽——本不该出现在这里的生命
+negative_prompt: neon cyberpunk, magenta glow, oversaturated, cartoon, anime, watermark, text artifacts, solid creature

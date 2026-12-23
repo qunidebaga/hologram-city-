@@ -1,0 +1,48 @@
+{
+  "series": "次世代 · 全息城市",
+  "author": "秦潇洋",
+  "style_core": {
+    "zh": "冷工业加仿生美学，冰青色体积光，半透明全息投影，真实城市照片光线逻辑，投影被雾气和环境光污染，克制，通透",
+    "en": "cold industrial meets biomimetic aesthetics, ice-cyan volumetric light, translucent hologram, real city photography lighting logic, projection contaminated by fog and ambient light, restrained, luminous but never brighter than the environment"
+  },
+  "works": [
+    {
+      "id": "01-daytime-bay",
+      "title": "白天海湾 · 楼体全息广告层",
+      "prompt_zh": "阴天漫射光下的滨海城市天际线，玻璃幕墙高楼立面悬浮着半透明冰青色全息广告层，体积光信息层与天光同级亮度，沙滩与跨海大桥在前景，写实摄影，克制的全息投影",
+      "prompt_en": "coastal city skyline under overcast diffuse light, translucent ice-cyan holographic advertising layers floating off glass tower facades, volumetric light matched to sky brightness, beach and sea bridge in foreground, photorealistic, restrained hologram",
+      "negative": "neon cyberpunk, magenta glow, oversaturated, cartoon, watermark, text artifacts",
+      "params": {"aspect": "16:9", "style": "photorealistic", "lighting": "overcast daylight"}
+    },
+    {
+      "id": "02-night-koi",
+      "title": "夜海锦鲤",
+      "prompt_zh": "深夜滨海天际线，一尾数十米长的冰青色全息锦鲤游过楼群之间，鳞片是细密体积光点阵，鱼鳍尾鳍以光丝拖曳衰减，楼体全息广告层呼应，海面微光，写实摄影",
+      "prompt_en": "night coastal skyline, a giant ice-cyan holographic koi fish swimming between towers, scales made of fine volumetric light points, fins trailing as decaying light filaments, holographic facade layers echoing below, photorealistic",
+      "negative": "solid fish, aquarium, neon pink, fantasy illustration, watermark",
+      "params": {"aspect": "16:9", "style": "photorealistic", "lighting": "deep night"}
+    },
+    {
+      "id": "04-old-street-whale",
+      "title": "老街鲸鱼 · 入夜",
+      "prompt_zh": "潮湿老街骑楼与电线之间，一头冰青色线框全息鲸鱼缓缓游过，投影光被电线切碎被雾气晕开，窗口暖光与鲸鱼冷光共存，行人撑伞，石板路反光，写实摄影",
+      "prompt_en": "wet old street with arcade buildings and tangled wires, an ice-cyan wireframe holographic whale drifting overhead, projection sliced by wires and softened by fog, warm window light against cold hologram light, pedestrians with umbrellas, reflective stone pavement, photorealistic",
+      "negative": "solid whale, ocean, cyberpunk neon signs, anime, watermark",
+      "params": {"aspect": "3:4", "style": "photorealistic", "lighting": "rainy dusk"}
+    },
+    {
+      "id": "06-dalian-godzilla",
+      "title": "大连湾 · 全息地标",
+      "prompt_zh": "大连星海湾夜空，百米级冰青色全息巨兽站在海面上，探照灯束与体积光互相穿透，海面倒影，沙滩人群举手机拍摄，跨海大桥灯光，写实摄影",
+      "prompt_en": "Dalian Xinghai Bay at night, a hundred-meter ice-cyan holographic kaiju standing on the sea, searchlight beams intersecting volumetric light, reflection on water, crowd on beach filming with phones, lit sea bridge, photorealistic",
+      "negative": "solid monster, destruction, fire, movie poster, watermark",
+      "params": {"aspect": "4:3", "style": "photorealistic", "lighting": "night event"}
+    }
+  ],
+  "products": [
+    {"id": "koen-01", "title": "月渊 KŌEN-01 全息锦鲤投影仪", "prompt_en": "minimal desktop volumetric light-field projector, a small holographic koi fish swimming in air above a matte base, ice-cyan and amber dual light, dark bedroom, product photography, restrained industrial design"},
+    {"id": "lumen-one", "title": "栖光 LUMEN ONE 全息 AI 伴侣", "prompt_en": "life-size translucent holographic companion figure made of ice-cyan volumetric light standing in a living room, honest projection look, small cylindrical base, soft ambient light, photorealistic"},
+    {"id": "hx-01", "title": "HX-01 随身全息发射器", "prompt_en": "pocket titanium hologram emitter device, small holographic figure in a dress projected above it, macro product photography, brushed metal, ice-cyan light"},
+    {"id": "aero-08", "title": "雾行 AERO-08 浮空车", "prompt_en": "next-generation electric hover car cruising above a foggy city at dawn, distributed propulsion, holographic HUD visible through canopy, cold industrial design, photorealistic"}
+  ]
+}
