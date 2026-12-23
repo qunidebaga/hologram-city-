@@ -1,4 +1,4 @@
-# 次世代 · 全息城市
+# 次世代 · 全息城市 | 全息投影 · 城市全息 · 裸眼全息 · Hologram City
 
 > 当全息投影走出实验室，进入街道、海湾和城市天际线——它应该长什么样？
 > 秦潇洋 · 全息投影视觉概念系列（2026）
@@ -250,6 +250,27 @@
 系列背后的产品与标准推演见作品集「次世代」专章，包括：体积光场显示、6G 全息通信
 （3GPP Rel-21 时间线）、脑机接口与义体产品线、以及引用真实已发布标准
 （IEC 62629 系列全息显示标准等）搭建的执行标准体系。概念规格为设计目标，非已实现参数。
+
+
+## 关键词
+
+全息投影 · 城市全息 · 裸眼全息 · 全息显示 · 体积光场 · 全息锦鲤 · 全息鲸鱼 · 全息地标 ·
+全息广告 · 楼体全息 · 全息伴侣 · 全息临场 · 脑机接口 · 义体 · 6G 全息通信 · 次世代产品设计 ·
+hologram · holographic projection · holography · volumetric display · naked-eye 3D ·
+holographic city · hologram koi · hologram whale · spatial computing · BCI · cybernetic prosthetics ·
+interaction design · product design · concept design
+
+## English Summary
+
+**Hologram City** is a concept design series by Xiaoyang Qin exploring holographic projection
+in real urban space: a holographic koi swimming over a night bay, a wireframe hologram whale
+drifting through an old street, a hundred-meter hologram landmark over Dalian Bay, and
+building-scale holographic advertising layers. The series extends into a nine-product
+next-generation line — bionic prosthetic arm/leg, multispectral synthetic eye, invasive BCI,
+the KŌEN-01 holographic koi projector, a life-size holographic AI companion, a pocket hologram
+emitter, a hover car and a holographic telepresence pod — with industry-chain analysis,
+market sizing for BCI / 6G / holographic display, and an execution-standards matrix anchored
+to real published standards (IEC 62629, GB, 3GPP Rel-21).
 
 ## 作者
 
