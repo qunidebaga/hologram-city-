@@ -323,6 +323,12 @@ python python/prompt_builder.py --scene 老街 --creature 鲸鱼 --time 入夜
 python python/prompt_builder.py --scene 海湾 --creature 锦鲤 --time 深夜 --lang en
 ```
 
+## 参与贡献 · Contributing
+
+本项目开放贡献：新作品投稿、提示词改进、Python 工具、技术考证、翻译都欢迎。
+Fork → 改 → Pull Request，合并后你就会出现在 Contributors 里。
+详见 [CONTRIBUTING.md](CONTRIBUTING.md)，新手从 Issues 里的 `good first issue` 开始。
+
 ## 关键词
 
 全息投影 · 城市全息 · 裸眼全息 · 全息显示 · 体积光场 · 全息锦鲤 · 全息鲸鱼 · 全息地标 ·
